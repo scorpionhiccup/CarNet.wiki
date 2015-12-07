@@ -7,10 +7,13 @@
 5. Install dependencies. 
    
   `pip install -r requirements.txt`
+
 6. Change working directory to carnet_webserver.
 
 `cd carnet_webserver/`
+
 7. Start the webserver. 
 
 `python manage.py runserver`
+
 8. Head to [default page](http://127.0.0.1:8000)
